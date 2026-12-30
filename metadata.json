@@ -1,0 +1,6 @@
+{
+  "name": "Government Middle School Chirki",
+  "description": "Official institutional website for Government Middle School Chirki (Est. 1935, UDISE 20061000101), Pirtand Block, Giridih District, Jharkhand.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
